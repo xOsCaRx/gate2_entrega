@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+indice_gate2/
+indice_simulado/
+*.jsonl
+.DS_Store
+env/
+*.py[cod]
+*.egg-info/
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.jsonl
+

@@ -1,0 +1,1 @@
+Proyecto IA: la integración está bloqueada por falta de acceso al ambiente de pruebas. El responsable debe gestionar el acceso antes de continuar.

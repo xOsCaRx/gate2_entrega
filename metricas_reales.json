@@ -1,0 +1,51 @@
+{
+  "simulado": false,
+  "alcance": "Evaluación de recuperación semántica sobre corpus piloto",
+  "k": 2,
+  "casos": [
+    {
+      "pregunta": "¿Cuál es el gap de avance?",
+      "esperados": [
+        "avance.txt"
+      ],
+      "recuperados": [
+        "avance.txt",
+        "presupuesto.txt"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "pregunta": "¿Qué bloquea la integración?",
+      "esperados": [
+        "riesgos.txt"
+      ],
+      "recuperados": [
+        "presupuesto.txt",
+        "riesgos.txt"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "pregunta": "¿Cuánto presupuesto se ha consumido?",
+      "esperados": [
+        "presupuesto.txt"
+      ],
+      "recuperados": [
+        "avance.txt",
+        "presupuesto.txt"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    }
+  ],
+  "promedios": {
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666
+  }
+}

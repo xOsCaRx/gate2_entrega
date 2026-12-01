@@ -1,0 +1,51 @@
+{
+  "simulado": true,
+  "alcance": "Prueba con embeddings no semánticos",
+  "k": 2,
+  "casos": [
+    {
+      "pregunta": "¿Cuál es el gap de avance?",
+      "esperados": [
+        "avance.txt"
+      ],
+      "recuperados": [
+        "presupuesto.txt",
+        "riesgos.txt"
+      ],
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0
+    },
+    {
+      "pregunta": "¿Qué bloquea la integración?",
+      "esperados": [
+        "riesgos.txt"
+      ],
+      "recuperados": [
+        "avance.txt",
+        "riesgos.txt"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    },
+    {
+      "pregunta": "¿Cuánto presupuesto se ha consumido?",
+      "esperados": [
+        "presupuesto.txt"
+      ],
+      "recuperados": [
+        "avance.txt",
+        "presupuesto.txt"
+      ],
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6666666666666666
+    }
+  ],
+  "promedios": {
+    "precision": 0.3333333333333333,
+    "recall": 0.6666666666666666,
+    "f1": 0.4444444444444444
+  }
+}
